@@ -28,7 +28,7 @@
     "build": "npm run clean && npm run tsc"
   },
   "dependencies": {
-    "axios": "^0.21.0",
+    "axios": "^1.23.0",
     "chalk": "^4.1.0",
     "mocha": "^8.2.1"
   },
